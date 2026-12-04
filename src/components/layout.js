@@ -37,6 +37,9 @@ const global = theme => css`
 
 const main = css`
   overflow-x: hidden; /* added to cater fade-in animation */
+  /* clip (where supported) hides overflow the same way but doesn't create a
+     scroll container, so position: sticky keeps working inside <main> */
+  overflow-x: clip;
 `
 
 const Layout = ({ children, headerMode }) => {
